@@ -16,9 +16,13 @@
     { key: "pr", label: "발간·보도", test: /발간|보도|전시|평가/ },
     { key: "program", label: "사업·행사" }
   ];
-  function categorize(text) {
-    for (var i = 1; i < CATEGORIES.length - 1; i++) {
-      if (CATEGORIES[i].test.test(text)) return CATEGORIES[i];
+  // 항목에 category가 지정돼 있으면 그 분류를, 없으면 내용 키워드로 판단
+  function categorize(it) {
+    for (var i = 1; i < CATEGORIES.length; i++) {
+      if (it.category === CATEGORIES[i].key) return CATEGORIES[i];
+    }
+    for (i = 1; i < CATEGORIES.length - 1; i++) {
+      if (CATEGORIES[i].test.test(it.text)) return CATEGORIES[i];
     }
     return CATEGORIES[CATEGORIES.length - 1];
   }
@@ -69,13 +73,13 @@
     data.forEach(function (y) {
       if (state.year !== "all" && state.year !== y.year) return;
       var items = y.items.filter(function (it) {
-        return state.cat === "all" || categorize(it.text).key === state.cat;
+        return state.cat === "all" || categorize(it).key === state.cat;
       });
       if (!items.length) return;
       total += items.length;
       html += '<section class="year-block"><h2 class="year">' + y.year + '<span class="count">' + items.length + '건</span></h2><ol class="events">';
       items.forEach(function (it) {
-        var c = categorize(it.text);
+        var c = categorize(it);
         var parts = it.date.split(".");
         html += '<li class="event"><time datetime="' + y.year + "-" + parts[0] + "-" + parts[1] + '">' +
           '<span class="m">' + parseInt(parts[0], 10) + '월</span><span class="d">' + parts[1] + '</span></time>' +

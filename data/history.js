@@ -1,5 +1,6 @@
 // 연혁 데이터 — 항목을 추가/수정하면 홈페이지에 바로 반영됩니다.
 // 형식: { date: "MM.DD", text: "내용", image: "images/history/파일명.jpg" }  (image는 생략 가능)
+// 분류를 직접 지정하려면 category: "org"(센터 운영) | "mou"(업무협약) | "award"(선정·수상) | "pr"(발간·보도) | "program"(사업·행사)
 window.HISTORY = [
   {
     "year": 2026,
@@ -78,6 +79,12 @@ window.HISTORY = [
         "date": "10.20",
         "text": "KBS 뉴스 「AI기반 발달장애인 도전적 행동」 중재사업 보도",
         "image": "images/history/2026-1020.jpg"
+      },
+      {
+        "date": "10.30",
+        "text": "성인발달장애인이 지각한 자신에 관한 생각이 자립의지에 미치는 영향",
+        "image": "images/history/2026-1030.jpg",
+        "category": "pr"
       }
     ]
   },
