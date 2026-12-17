@@ -33,9 +33,13 @@
     });
   }
   // 「…」 로 묶인 사업명을 강조
+  // 「…」 또는 **…** 로 묶인 부분을 굵게
   function format(text) {
-    return escapeHtml(text).replace(/「([^」]+)」/g, '<strong>「$1」</strong>');
+    return escapeHtml(text)
+      .replace(/「([^」]+)」/g, '<strong>「$1」</strong>')
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
   }
+  function plain(text) { return text.replace(/\*\*/g, ""); }
 
   var state = { year: "all", cat: "all" };
   var tabs = document.querySelector(".year-tabs");
@@ -84,8 +88,8 @@
         html += '<li class="event"><time datetime="' + y.year + "-" + parts[0] + "-" + parts[1] + '">' +
           '<span class="m">' + parseInt(parts[0], 10) + '월</span><span class="d">' + parts[1] + '</span></time>' +
           '<div class="body' + (it.image ? " has-photo" : "") + '">' +
-          (it.image ? '<button type="button" class="photo" data-src="' + escapeHtml(it.image) + '" data-caption="' + y.year + "." + escapeHtml(it.date + " " + it.text) + '" aria-label="사진 크게 보기">' +
-            '<img src="' + escapeHtml(it.image) + '" alt="' + escapeHtml(it.text) + '" loading="lazy" decoding="async" /></button>' : "") +
+          (it.image ? '<button type="button" class="photo" data-src="' + escapeHtml(it.image) + '" data-caption="' + y.year + "." + escapeHtml(it.date + " " + plain(it.text)) + '" aria-label="사진 크게 보기">' +
+            '<img src="' + escapeHtml(it.image) + '" alt="' + escapeHtml(plain(it.text)) + '" loading="lazy" decoding="async" /></button>' : "") +
           '<div class="text"><span class="tag tag-' + c.key + '">' + c.label + '</span><p>' + format(it.text) + "</p></div></div></li>";
       });
       html += "</ol></section>";
