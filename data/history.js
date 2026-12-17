@@ -88,6 +88,12 @@ window.HISTORY = [
         "category": "pr"
       },
       {
+        "date": "12.10",
+        "text": "「2026년 당사자대회 '감.다.살'-감각을 다채롭게, 삶을 나답게!」 사업진행",
+        "image": "images/history/2026-1210.jpg",
+        "category": "program"
+      },
+      {
         "date": "12.26",
         "text": "「2026년 중랑구발달장애인평생교육센터 이용자 만족도 조사」 발간",
         "category": "pr",
