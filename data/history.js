@@ -100,16 +100,16 @@ window.HISTORY = [
         "category": "program"
       },
       {
+        "date": "12.16",
+        "text": "「2026년 중랑구발달장애인평생교육센터 이용자 만족도 조사」 발간",
+        "category": "pr",
+        "image": "images/history/2026-1216.jpg"
+      },
+      {
         "date": "12.17",
         "text": "「중랑구 ESG 환경(E) 우수 인증사례 - __발달장애인 자조모임 한땀한땀 친구들__」 선정",
         "image": "images/history/2026-1217.jpg",
         "category": "award"
-      },
-      {
-        "date": "12.26",
-        "text": "「2026년 중랑구발달장애인평생교육센터 이용자 만족도 조사」 발간",
-        "category": "pr",
-        "image": "images/history/2026-1226.jpg"
       }
     ]
   },
