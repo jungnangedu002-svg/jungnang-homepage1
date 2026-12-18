@@ -123,7 +123,7 @@ main { padding-top: 0; padding-bottom: 64px; }
   background: rgba(255, 255, 255, .15); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer;
 }
 .body strong { font-weight: 700; }
-.body .sub { font-size: .85em; }
+.body .sub { font-size: .85em; font-weight: 400; }
 .tag { display: inline-block; font-size: .75rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
 .tag-org { color: var(--org); background: var(--org-soft); }
 .tag-mou { color: var(--mou); background: var(--mou-soft); }
