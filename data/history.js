@@ -62,6 +62,12 @@ window.HISTORY = [
         "image": "images/history/2026-0825.jpg"
       },
       {
+        "date": "08.26",
+        "text": "「사회복지현장 업무효율 증진을 위한 사무기기 지원사업 '열매오피스체인지'」 공모사업 선정",
+        "image": "images/history/2026-0826.jpg",
+        "category": "award"
+      },
+      {
         "date": "09.02",
         "text": "「서울특별시 발달장애인 문화체육한마당대회」 그림 전시 공모전 입상",
         "image": "images/history/2026-0902.jpg"
