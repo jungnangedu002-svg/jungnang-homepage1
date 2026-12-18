@@ -37,9 +37,10 @@
   function format(text) {
     return escapeHtml(text)
       .replace(/「([^」]+)」/g, '<strong>「$1」</strong>')
-      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/__([^_]+)__/g, '<small class="sub">$1</small>');
   }
-  function plain(text) { return text.replace(/\*\*/g, ""); }
+  function plain(text) { return text.replace(/\*\*|__/g, ""); }
 
   var state = { year: "all", cat: "all" };
   var tabs = document.querySelector(".year-tabs");

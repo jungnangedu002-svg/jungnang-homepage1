@@ -1,6 +1,6 @@
 // 연혁 데이터 — 항목을 추가/수정하면 홈페이지에 바로 반영됩니다.
 // 형식: { date: "MM.DD", text: "내용", image: "images/history/파일명.jpg" }  (image는 생략 가능)
-// 굵게 표시: 「사업명」 또는 **굵게 할 부분**
+// 굵게 표시: 「사업명」 또는 **굵게 할 부분**  /  작은 글씨: __작게 할 부분__
 // 분류를 직접 지정하려면 category: "org"(센터 운영) | "mou"(업무협약) | "award"(선정·수상) | "pr"(발간·보도) | "program"(사업·행사)
 window.HISTORY = [
   {
@@ -98,6 +98,12 @@ window.HISTORY = [
         "text": "「2026년 당사자대회 '감.다.살'-감각을 다채롭게, 삶을 나답게!」 사업진행",
         "image": "images/history/2026-1210.jpg",
         "category": "program"
+      },
+      {
+        "date": "12.17",
+        "text": "「중랑구 ESG 환경(E) 우수 인증사례 - __발달장애인 자조모임 한땀한땀 친구들__」 선정",
+        "image": "images/history/2026-1217.jpg",
+        "category": "award"
       },
       {
         "date": "12.26",
